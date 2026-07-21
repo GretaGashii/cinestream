@@ -1,0 +1,25 @@
+{
+  "name": "cinestream",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seedData.js",
+    "test:pipelines": "node scripts/test_pipelines.js",
+    "test:recs": "node scripts/test_recommendations.js",
+    "test:redis": "node scripts/test_redis_flow.js",
+    "test:crud": "node scripts/test_crud.js",
+    "validate:indexes": "node scripts/validate_indexes.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "mongoose": "^8.5.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "mingo": "^6.7.2"
+  }
+}
