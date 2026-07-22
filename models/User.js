@@ -5,8 +5,7 @@
 //                   The profile page shows the recent activity, so
 //                   embedding keeps it to a single read. The array cannot
 //                   grow without a limit because $slice drops the oldest
-//                   entry on every push. The full history lives in Neo4j
-//                   as (User)-[:WATCHED]->(Movie).
+//                   entry on every push. 
 
 const mongoose = require('mongoose');
 
